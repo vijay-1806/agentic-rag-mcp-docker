@@ -1,0 +1,11 @@
+# Secret API Keys (NEVER push this!)
+.env
+
+# Virtual Environment & Cache
+venv/
+__pycache__/
+*.pyc
+wheels/
+
+# Local Vector Database (Users can generate this using ingest.py)
+vector_db/
